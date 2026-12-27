@@ -8,7 +8,7 @@ Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con t
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3n-0.14.0-c8792b" alt="Versión 0.14.0">
+<img src="https://img.shields.io/badge/versi%C3%B3n-0.15.0-c8792b" alt="Versión 0.15.0">
 <img src="https://img.shields.io/badge/Windows-10%20y%2011-2f6f4f" alt="Windows 10 y 11">
 <img src="https://img.shields.io/badge/jugadores-de%203%20a%206-3a6ea5" alt="De 3 a 6 jugadores">
 <img src="https://img.shields.io/badge/idioma-castellano-8a2f2f" alt="En castellano">
@@ -78,6 +78,9 @@ sus piezas. Y si se lo quitas, lo verás volar hasta ti.
 
 **🎲 Las cosas pesan.** Las piezas, las jarras, los dados y las piedras chocan, ruedan y se rompen como en la realidad. El mar tiene
 oleaje y la arena se cava.
+
+**🎵 Suena a sobremesa.** Cuatro piezas tranquilas de laúd, arpa, flauta y viola acompañan la partida, compuestas para el juego. Entre una y
+otra hay ratos de silencio, para oír la isla y la taberna. Y si prefieres jugar sin música, se quita con un botón.
 
 **🎨 Un aspecto propio.** Formas y movimientos realistas con un acabado cálido, de maqueta. Muchos de los modelos, animales, texturas
 y sonidos están hechos con código, no con programas de dibujo.
@@ -290,6 +293,8 @@ Las horas son las de la península, en 2026.
 | 27/12 · 00:10 | «Cinco caminos» pasa a ser **Tres caminos**, que ya se consigue. Las cartas de reto se pueden quitar |
 | 27/12 · 00:38 | **La Gran Expedición y la Fortaleza del Guardián tienen su cartel,** que va a la mesa de quien las gana |
 | 27/12 · 00:48 | Los puntos de todos se ven siempre, mires donde mires. **Versión 0.14.0** |
+| 27/12 · 09:00 | **Música para jugar:** cuatro piezas propias que se van turnando, con su volumen y su botón para quitarlas |
+| 27/12 · 09:35 | Los cuadros de cambiar y de robar cartas se colocan sin tapar nada, sea cual sea la pantalla y el largo de los nombres. **Versión 0.15.0** |
 
 ## Qué ordenador hace falta
 
