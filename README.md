@@ -14,9 +14,9 @@ Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con t
 <img src="https://img.shields.io/badge/idioma-castellano-8a2f2f" alt="En castellano">
 </p>
 
-<p align="center"><a href="https://github.com/JesusJacky/Islabrava-juego/releases/download/v0.15.0/Islabrava-video-promocional.mp4"><img src="docs/readme/video.jpg" alt="Ver el vídeo de Islabrava" width="100%"></a></p>
+<p align="center"><a href="https://jesusjacky.github.io/Islabrava-juego/"><img src="docs/readme/video.jpg" alt="Ver el vídeo y las fotos de Islabrava" width="100%"></a></p>
 
-<p align="center"><sub>76 segundos de juego de verdad. Al pulsar se descarga el vídeo (188 MB) y se abre con tu reproductor.</sub></p>
+<p align="center"><sub>Pulsa para ver el vídeo y doce fotos del juego.</sub></p>
 
 ## Qué es
 
@@ -299,7 +299,7 @@ Las horas son las de la península, en 2026.
 | 27/12 · 00:48 | Los puntos de todos se ven siempre, mires donde mires. **Versión 0.14.0** |
 | 27/12 · 09:00 | **Música para jugar:** cuatro piezas propias que se van turnando, con su volumen y su botón para quitarlas |
 | 27/12 · 09:35 | Los cuadros de cambiar y de robar cartas se colocan sin tapar nada, sea cual sea la pantalla y el largo de los nombres. **Versión 0.15.0** |
-| 27/12 · 11:11 | El vídeo de presentación, en la portada de esta página |
+| 27/12 · 11:22 | **La página del juego:** el vídeo de presentación y doce fotos, para verlo sin descargar nada |
 
 ## Qué ordenador hace falta
 
