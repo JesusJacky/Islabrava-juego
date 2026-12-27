@@ -8,7 +8,7 @@ Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con t
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3n-0.13.0-c8792b" alt="Versión 0.13.0">
+<img src="https://img.shields.io/badge/versi%C3%B3n-0.14.0-c8792b" alt="Versión 0.14.0">
 <img src="https://img.shields.io/badge/Windows-10%20y%2011-2f6f4f" alt="Windows 10 y 11">
 <img src="https://img.shields.io/badge/jugadores-de%203%20a%206-3a6ea5" alt="De 3 a 6 jugadores">
 <img src="https://img.shields.io/badge/idioma-castellano-8a2f2f" alt="En castellano">
@@ -36,8 +36,18 @@ y el tiempo hace de las suyas. Y está sobre la mesa de una taberna que también
 ## Dos formas de jugar
 
 **Islabrava.** Las estaciones cambian cada cuatro rondas y la isla con ellas. En verano arde el trigo, en invierno la nieve cierra las
-montañas y en primavera los bosques dan de más. Hay buenas y malas cosechas, y tormentas que encarecen los puertos. El cambio de
-estación se anuncia una ronda antes: prepararse es cosa tuya.
+montañas y en primavera los bosques dan de más. Cada recurso tiene su época buena y su época mala. El cambio de estación se anuncia
+una ronda antes: prepararse es cosa tuya.
+
+| Estación | Puede dar de más | Puede dar de menos |
+|---|---|---|
+| 🌸 **Primavera** | Madera y trigo | Arcilla |
+| ☀️ **Verano** | Arcilla | Trigo y oveja |
+| 🍂 **Otoño** | Piedra | Madera |
+| ❄️ **Invierno** | Oveja | Piedra |
+
+Y en cualquier momento del año, una tormenta encarece un puerto, un mercader generoso regala una carta en otro, o la tierra tiembla y el
+ladrón sale corriendo a esconderse donde menos te conviene.
 
 **Clásico.** Las reglas de siempre, sin sobresaltos.
 
@@ -62,6 +72,9 @@ que da la hora de tu casa. Cambia con las estaciones y se adorna en nueve fiesta
 **🤝 Los rivales tienen motivos.** Cada uno hace sus planes y solo cambia cartas si le conviene. Si te dice que no, te cuenta por
 qué: que las guarda para un poblado, o que vas ganando y no piensa ayudarte. No hacen trampas y nunca ven tus cartas. ¿Que
 no cede? Pulsa «Forzar» y prueba con tu labia: alguna vez cuela.
+
+**🏆 Los méritos se lucen.** Quien consigue La Gran Expedición o la Fortaleza del Guardián recibe su cartel, que se posa en la mesa junto a
+sus piezas. Y si se lo quitas, lo verás volar hasta ti.
 
 **🎲 Las cosas pesan.** Las piezas, las jarras, los dados y las piedras chocan, ruedan y se rompen como en la realidad. El mar tiene
 oleaje y la arena se cava.
@@ -135,8 +148,19 @@ jugador tiene un turno para intentarlo. Si nadie lo consigue, no hay premio.
 </tr>
 <tr>
 <td width="33%" align="center" valign="top"><img src="docs/readme/cartas/buena-racha.webp" alt="Carta: Buena racha" width="190"><br><b>Buena racha</b><br>Quien compre dos Cartas de la Ambición en el mismo turno se lleva otra gratis.</td>
-<td width="33%" align="center" valign="top"><img src="docs/readme/cartas/cinco-caminos.webp" alt="Carta: Cinco caminos" width="190"><br><b>Cinco caminos</b><br>El primero que haga cinco carreteras seguidas en esa ronda recupera lo que ha pagado por ellas.</td>
-<td width="33%" align="center" valign="top"><img src="docs/readme/cartas/a-buen-puerto.webp" alt="Carta: A buen puerto" width="190"><br><b>A buen puerto</b><br>Quien funde un poblado en un puerto libre de madera, oveja, trigo o piedra recibe cuatro cartas de lo mismo.</td>
+<td width="33%" align="center" valign="top"><img src="docs/readme/cartas/tres-caminos.webp" alt="Carta: Tres caminos" width="190"><br><b>Tres caminos</b><br>El primero que haga tres carreteras seguidas en esa ronda recupera la madera o la arcilla que ha pagado por ellas. La que elija.</td>
+<td width="33%" align="center" valign="top"><img src="docs/readme/cartas/a-buen-puerto.webp" alt="Carta: A buen puerto" width="190"><br><b>A buen puerto</b><br>Quien funde un poblado en un puerto libre de un solo recurso recibe cuatro cartas de lo mismo. Los de tres por uno no cuentan.</td>
+</tr>
+</table>
+
+### Los dos premios de la mesa
+
+Valen dos puntos cada uno y van cambiando de manos. Su cartel se queda junto a las piezas de quien lo tiene, a la vista de todos.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="docs/readme/premio-expedicion.jpg" alt="El cartel de La Gran Expedición, en la mesa"><br><b>La Gran Expedición</b><br>Para la ruta más larga, a partir de cinco carreteras seguidas. Si alguien hace una más larga, se la queda.</td>
+<td width="50%" align="center" valign="top"><img src="docs/readme/premio-fortaleza.jpg" alt="El cartel de la Fortaleza del Guardián, en la mesa"><br><b>Fortaleza del Guardián</b><br>Para el primero que juegue tres cartas de Guardián. La pierde si otro juega más que él.</td>
 </tr>
 </table>
 
@@ -145,6 +169,7 @@ jugador tiene un turno para intentarlo. Si nadie lo consigue, no hay premio.
 | | |
 |---|---|
 | **Dos modos** | Islabrava, con estaciones y sucesos que cambian lo que da la tierra, o Clásico |
+| **Con retos o sin ellos** | Las cartas de reto se pueden quitar al crear la partida |
 | **En solitario** | De 3 a 6 jugadores, con rivales fáciles, normales o difíciles |
 | **Con amigos** | Una sala con un código de seis letras y números. Sin cuentas, sin registros y sin pagar nada |
 | **Mezclado** | Los sitios que falten los ocupan rivales del juego: dos amigos pueden jugar una partida de seis |
@@ -259,6 +284,12 @@ Las horas son las de la península, en 2026.
 | 26/12 · 20:04 | Los rivales cuentan con todo ello al hacer sus planes |
 | 26/12 · 20:04 | Partidas a 14 puntos, elegidos tras miles de partidas de prueba con 3, 4, 5 y 6 jugadores |
 | 26/12 · 21:33 | Va más suelto con gráficas potentes. Si alguna vez se cierra de golpe, te propone otra forma de dibujar. **Versión 0.13.0** |
+| 26/12 · 23:42 | Los logotipos del principio entran sin temblar |
+| 27/12 · 00:10 | **Cada recurso tiene su época buena y su época mala:** llegan el agua de mayo y la sequía, con el prado seco y todo |
+| 27/12 · 00:10 | Puertos generosos que regalan una carta, y terremotos que espantan al ladrón |
+| 27/12 · 00:10 | «Cinco caminos» pasa a ser **Tres caminos**, que ya se consigue. Las cartas de reto se pueden quitar |
+| 27/12 · 00:38 | **La Gran Expedición y la Fortaleza del Guardián tienen su cartel,** que va a la mesa de quien las gana |
+| 27/12 · 00:48 | Los puntos de todos se ven siempre, mires donde mires. **Versión 0.14.0** |
 
 ## Qué ordenador hace falta
 
