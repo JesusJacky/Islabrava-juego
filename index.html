@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islabrava</title>
+<meta name="description" content="Un juego de mesa que está vivo. Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con tus amigos.">
+<meta property="og:title" content="Islabrava">
+<meta property="og:description" content="Un juego de mesa que está vivo. Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con tus amigos.">
+<meta property="og:image" content="https://jesusjacky.github.io/Islabrava-juego/portada.jpg">
+<link rel="icon" href="fotos/video-mini.jpg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+	<h1>Islabrava</h1>
+	<section class="carrusel" aria-label="Vídeo y fotos del juego">
+		<div class="marco" id="marco">
+			<video id="video" src="islabrava.mp4" poster="portada.jpg" preload="metadata" playsinline></video>
+			<img id="foto" alt="" hidden>
+			<button id="ver" class="ver" type="button">Ver el vídeo</button>
+			<button id="antes" class="flecha antes" type="button" aria-label="Anterior"></button>
+			<button id="despues" class="flecha despues" type="button" aria-label="Siguiente"></button>
+		</div>
+		<p id="pie" class="pie" aria-live="polite"></p>
+		<div id="tira" class="tira"></div>
+	</section>
+	<aside>
+		<img src="cabecera.jpg" width="920" height="430" alt="Islabrava">
+		<p><b>Un juego de mesa que está vivo.</b> Coloniza una isla en 3D sobre la mesa de una taberna: funda poblados, abre caminos y negocia con los demás mientras las estaciones cambian las reglas.</p>
+		<ul>
+			<li>De 3 a 6 jugadores</li>
+			<li>Contra la máquina o con tus amigos</li>
+			<li>Windows 10 y 11, en castellano</li>
+		</ul>
+		<a class="boton" href="https://github.com/JesusJacky/Islabrava-juego/releases/latest">Descargar gratis</a>
+		<a href="https://github.com/JesusJacky/Islabrava-juego#readme">Saber más del juego</a>
+	</aside>
+</main>
+<script src="carrusel.js"></script>
+</body>
+</html>
