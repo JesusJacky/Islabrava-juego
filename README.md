@@ -8,7 +8,7 @@ Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con t
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3n-0.15.0-c8792b" alt="Versión 0.15.0">
+<img src="https://img.shields.io/badge/versi%C3%B3n-0.16.0-c8792b" alt="Versión 0.16.0">
 <img src="https://img.shields.io/badge/Windows-10%20y%2011-2f6f4f" alt="Windows 10 y 11">
 <img src="https://img.shields.io/badge/jugadores-de%203%20a%206-3a6ea5" alt="De 3 a 6 jugadores">
 <img src="https://img.shields.io/badge/idioma-castellano-8a2f2f" alt="En castellano">
@@ -74,11 +74,12 @@ y terremotos que tiran casas y luego las levantan. Y unas cuantas sorpresas que 
 que da la hora de tu casa. Cambia con las estaciones y se adorna en nueve fiestas del año.
 
 **🤝 Los rivales tienen motivos.** Cada uno hace sus planes y solo cambia cartas si le conviene. Si te dice que no, te cuenta por
-qué: que las guarda para un poblado, o que vas ganando y no piensa ayudarte. No hacen trampas y nunca ven tus cartas. ¿Que
-no cede? Pulsa «Forzar» y prueba con tu labia: alguna vez cuela.
+qué: que las guarda para un poblado, o que vas ganando y no piensa ayudarte. No hacen trampas y nunca ven tus cartas. Si
+prefieres que no te ofrezcan cambios, se lo dices con una casilla. ¿Que no cede? Pulsa «Forzar» y prueba con tu labia: alguna vez cuela.
 
 **🏆 Los méritos se lucen.** Quien consigue La Gran Expedición o la Fortaleza del Guardián recibe su cartel, que se posa en la mesa junto a
-sus piezas. Y si se lo quitas, lo verás volar hasta ti.
+sus piezas. Y si se lo quitas, lo verás volar hasta ti. Hay dos más para quien se empeñe: la Ruta de la Seda y la Resistencia de Cartagena de
+Indias. También verás formar en la mesa a los guardianes que ha jugado cada uno.
 
 **🎲 Las cosas pesan.** Las piezas, las jarras, los dados y las piedras chocan, ruedan y se rompen como en la realidad. El mar tiene
 oleaje y la arena se cava.
@@ -160,14 +161,18 @@ jugador tiene un turno para intentarlo. Si nadie lo consigue, no hay premio.
 </tr>
 </table>
 
-### Los dos premios de la mesa
+### Los cuatro premios de la mesa
 
-Valen dos puntos cada uno y van cambiando de manos. Su cartel se queda junto a las piezas de quien lo tiene, a la vista de todos.
+Valen dos puntos cada uno, se suman entre sí y van cambiando de manos. Su cartel se queda junto a las piezas de quien lo tiene, a la vista de todos.
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top"><img src="docs/readme/premio-expedicion.jpg" alt="El cartel de La Gran Expedición, en la mesa"><br><b>La Gran Expedición</b><br>Para la ruta más larga, a partir de cinco carreteras seguidas. Si alguien hace una más larga, se la queda.</td>
 <td width="50%" align="center" valign="top"><img src="docs/readme/premio-fortaleza.jpg" alt="El cartel de la Fortaleza del Guardián, en la mesa"><br><b>Fortaleza del Guardián</b><br>Para el primero que juegue tres cartas de Guardián. La pierde si otro juega más que él.</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="docs/readme/premio-seda.jpg" alt="El cartel de la Ruta de la Seda, en la mesa"><br><b>Ruta de la Seda</b><br>Para la ruta más larga cuando llega a diez carreteras seguidas. Se suma a La Gran Expedición: cuatro puntos entre las dos.</td>
+<td width="50%" align="center" valign="top"><img src="docs/readme/premio-cartagena.jpg" alt="El cartel de la Resistencia de Cartagena de Indias, en la mesa"><br><b>Resistencia de Cartagena de Indias</b><br>Para el primero que juegue seis cartas de Guardián. Se suma a la Fortaleza: otros cuatro puntos.</td>
 </tr>
 </table>
 
@@ -181,8 +186,9 @@ Valen dos puntos cada uno y van cambiando de manos. Su cartel se queda junto a l
 | **Con amigos** | Una sala con un código de seis letras y números. Sin cuentas, sin registros y sin pagar nada |
 | **Mezclado** | Los sitios que falten los ocupan rivales del juego: dos amigos pueden jugar una partida de seis |
 | **Si a alguien se le corta** | Se le espera dos minutos. Luego sigue el ordenador por él, y al volver con el mismo código recupera su sitio y sus cartas |
-| **Sin esperas eternas** | Cada turno tiene un tiempo máximo, de 1 a 10 minutos. Entre personas se puede quitar |
+| **Sin esperas eternas** | Cada turno tiene un tiempo máximo, de 1 a 30 minutos, y hay 2 aparte para tirar los dados. Entre personas se puede quitar |
 | **Tamaños** | Tres islas, con el reparto al azar en cada partida |
+| **Pausa** | Contra el ordenador, Escape lo para todo. Con amigos, la partida sigue |
 | **Guardado** | Se guarda sola y se sigue otro día, también las partidas con amigos |
 | **Chat** | Para negociar, o para picarse |
 | **Reglas** | Explicadas dentro del juego, paso a paso y con las dudas más habituales resueltas |
@@ -300,6 +306,13 @@ Las horas son las de la península, en 2026.
 | 27/12 · 09:00 | **Música para jugar:** cuatro piezas propias que se van turnando, con su volumen y su botón para quitarlas |
 | 27/12 · 09:35 | Los cuadros de cambiar y de robar cartas se colocan sin tapar nada, sea cual sea la pantalla y el largo de los nombres. **Versión 0.15.0** |
 | 27/12 · 11:22 | **La página del juego:** el vídeo de presentación y doce fotos, para verlo sin descargar nada |
+| 27/12 · 12:10 | **Los dados deciden quién empieza,** y el turno va hacia la derecha, como en una mesa de verdad |
+| 27/12 · 12:39 | Más calma para jugar: cinco minutos por turno, y tarjetas que se esconden para mirar la isla |
+| 27/12 · 12:48 | Los rivales cambian cartas con más medida y no se ceban con nadie al mover al ladrón |
+| 27/12 · 12:56 | **Dos premios nuevos:** la Ruta de la Seda y la Resistencia de Cartagena de Indias, con su dibujo y su cartel |
+| 27/12 · 12:56 | Los guardianes que ha jugado cada uno forman en la mesa, junto a sus piezas |
+| 27/12 · 13:10 | Los números de la isla se leen bien desde lejos, también entre los árboles |
+| 27/12 · 13:12 | Un botón busca al ladrón y lo señala con fuegos artificiales, y Escape pone la partida en pausa. **Versión 0.16.0** |
 
 ## Qué ordenador hace falta
 
