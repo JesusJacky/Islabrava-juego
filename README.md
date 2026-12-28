@@ -8,7 +8,7 @@ Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con t
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3n-0.16.0-c8792b" alt="Versión 0.16.0">
+<img src="https://img.shields.io/badge/versi%C3%B3n-0.16.1-c8792b" alt="Versión 0.16.1">
 <img src="https://img.shields.io/badge/Windows-10%20y%2011-2f6f4f" alt="Windows 10 y 11">
 <img src="https://img.shields.io/badge/jugadores-de%203%20a%206-3a6ea5" alt="De 3 a 6 jugadores">
 <img src="https://img.shields.io/badge/idioma-castellano-8a2f2f" alt="En castellano">
@@ -51,7 +51,7 @@ una ronda antes: prepararse es cosa tuya.
 | ❄️ **Invierno** | Oveja | Piedra |
 
 Y en cualquier momento del año, una tormenta encarece un puerto, un mercader generoso regala una carta en otro, o la tierra tiembla y el
-ladrón sale corriendo a esconderse donde menos te conviene.
+forajido sale corriendo a esconderse donde menos te conviene.
 
 **Clásico.** Las reglas de siempre, sin sobresaltos.
 
@@ -74,8 +74,9 @@ y terremotos que tiran casas y luego las levantan. Y unas cuantas sorpresas que 
 que da la hora de tu casa. Cambia con las estaciones y se adorna en nueve fiestas del año.
 
 **🤝 Los rivales tienen motivos.** Cada uno hace sus planes y solo cambia cartas si le conviene. Si te dice que no, te cuenta por
-qué: que las guarda para un poblado, o que vas ganando y no piensa ayudarte. No hacen trampas y nunca ven tus cartas. Si
-prefieres que no te ofrezcan cambios, se lo dices con una casilla. ¿Que no cede? Pulsa «Forzar» y prueba con tu labia: alguna vez cuela.
+qué: que las guarda para un poblado, o que vas ganando y no piensa ayudarte. También tienen memoria: si les robas,
+les pones el forajido o les pides tres cartas por una, se acuerdan. Pero no se ceban con nadie, ni con quien gana. No hacen trampas y
+nunca ven tus cartas. Si prefieres que no te ofrezcan cambios, se lo dices con una casilla. ¿Que no cede? Pulsa «Forzar» y prueba con tu labia: alguna vez cuela.
 
 **🏆 Los méritos se lucen.** Quien consigue La Gran Expedición o la Fortaleza del Guardián recibe su cartel, que se posa en la mesa junto a
 sus piezas. Y si se lo quitas, lo verás volar hasta ti. Hay dos más para quien se empeñe: la Ruta de la Seda y la Resistencia de Cartagena de
@@ -120,7 +121,7 @@ El Trofeo no hace falta usarlo: cuenta desde que lo tienes.
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><img src="docs/readme/cartas/guardian.webp" alt="Carta: Guardián" width="190"><br><b>Guardián</b><br>Mueves al ladrón a otra casilla y robas una carta a alguien que tenga algo construido allí. Quien juegue antes tres se queda con la Fortaleza del Guardián, que vale 2 puntos.</td>
+<td width="33%" align="center" valign="top"><img src="docs/readme/cartas/guardian.webp" alt="Carta: Guardián" width="190"><br><b>Guardián</b><br>Mueves al forajido a otra casilla y robas una carta a alguien que tenga algo construido allí. Quien juegue antes tres se queda con la Fortaleza del Guardián, que vale 2 puntos.</td>
 <td width="33%" align="center" valign="top"><img src="docs/readme/cartas/trofeo.webp" alt="Carta: Trofeo" width="190"><br><b>Trofeo</b><br>Un punto que nadie más ve. Se enseña al ganar, y ahí vienen las sorpresas.</td>
 <td width="33%" align="center" valign="top"><img src="docs/readme/cartas/caminos.webp" alt="Carta: Caminos" width="190"><br><b>Caminos</b><br>Pones dos carreteras sin pagar nada. Bueno para llegar antes a un sitio, o para hacerte con La Gran Expedición.</td>
 </tr>
@@ -263,7 +264,7 @@ Las horas son las de la península, en 2026.
 ### Fase 2 · Las reglas
 | Cuándo | Qué hay de nuevo |
 |---|---|
-| 25/12 · 20:35 | El juego de mesa completo: producción, comercio, construcción, ladrón, cartas y victoria |
+| 25/12 · 20:35 | El juego de mesa completo: producción, comercio, construcción, forajido, cartas y victoria |
 | 25/12 · 23:23 | Las dudas del reglamento, resueltas y explicadas dentro del juego |
 
 ### Fase 3 · Contra la máquina
@@ -299,7 +300,7 @@ Las horas son las de la península, en 2026.
 | 26/12 · 21:33 | Va más suelto con gráficas potentes. Si alguna vez se cierra de golpe, te propone otra forma de dibujar. **Versión 0.13.0** |
 | 26/12 · 23:42 | Los logotipos del principio entran sin temblar |
 | 27/12 · 00:10 | **Cada recurso tiene su época buena y su época mala:** llegan el agua de mayo y la sequía, con el prado seco y todo |
-| 27/12 · 00:10 | Puertos generosos que regalan una carta, y terremotos que espantan al ladrón |
+| 27/12 · 00:10 | Puertos generosos que regalan una carta, y terremotos que espantan al forajido |
 | 27/12 · 00:10 | «Cinco caminos» pasa a ser **Tres caminos**, que ya se consigue. Las cartas de reto se pueden quitar |
 | 27/12 · 00:38 | **La Gran Expedición y la Fortaleza del Guardián tienen su cartel,** que va a la mesa de quien las gana |
 | 27/12 · 00:48 | Los puntos de todos se ven siempre, mires donde mires. **Versión 0.14.0** |
@@ -308,11 +309,14 @@ Las horas son las de la península, en 2026.
 | 27/12 · 11:22 | **La página del juego:** el vídeo de presentación y doce fotos, para verlo sin descargar nada |
 | 27/12 · 12:10 | **Los dados deciden quién empieza,** y el turno va hacia la derecha, como en una mesa de verdad |
 | 27/12 · 12:39 | Más calma para jugar: cinco minutos por turno, y tarjetas que se esconden para mirar la isla |
-| 27/12 · 12:48 | Los rivales cambian cartas con más medida y no se ceban con nadie al mover al ladrón |
+| 27/12 · 12:48 | Los rivales cambian cartas con más medida y no se ceban con nadie al mover al forajido |
 | 27/12 · 12:56 | **Dos premios nuevos:** la Ruta de la Seda y la Resistencia de Cartagena de Indias, con su dibujo y su cartel |
 | 27/12 · 12:56 | Los guardianes que ha jugado cada uno forman en la mesa, junto a sus piezas |
 | 27/12 · 13:10 | Los números de la isla se leen bien desde lejos, también entre los árboles |
-| 27/12 · 13:12 | Un botón busca al ladrón y lo señala con fuegos artificiales, y Escape pone la partida en pausa. **Versión 0.16.0** |
+| 27/12 · 13:12 | Un botón busca al forajido y lo señala con fuegos artificiales, y Escape pone la partida en pausa. **Versión 0.16.0** |
+| 28/12 · 07:24 | El forajido se reparte entre todos: los rivales ya no se lo ponen una y otra vez a quien no va por delante |
+| 28/12 · 08:20 | El resumen del final dice cuánto ha durado la partida |
+| 28/12 · 08:54 | Los rivales recuerdan quién les ha fastidiado, y ya no van siempre a por quien gana. **Versión 0.16.1** |
 
 ## Qué ordenador hace falta
 
