@@ -8,7 +8,7 @@ Coloniza una isla en 3D sobre la mesa de una taberna, contra la máquina o con t
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3n-0.16.1-c8792b" alt="Versión 0.16.1">
+<img src="https://img.shields.io/badge/versi%C3%B3n-0.16.2-c8792b" alt="Versión 0.16.2">
 <img src="https://img.shields.io/badge/Windows-10%20y%2011-2f6f4f" alt="Windows 10 y 11">
 <img src="https://img.shields.io/badge/jugadores-de%203%20a%206-3a6ea5" alt="De 3 a 6 jugadores">
 <img src="https://img.shields.io/badge/idioma-castellano-8a2f2f" alt="En castellano">
@@ -317,6 +317,8 @@ Las horas son las de la península, en 2026.
 | 28/12 · 07:24 | El forajido se reparte entre todos: los rivales ya no se lo ponen una y otra vez a quien no va por delante |
 | 28/12 · 08:20 | El resumen del final dice cuánto ha durado la partida |
 | 28/12 · 08:54 | Los rivales recuerdan quién les ha fastidiado, y ya no van siempre a por quien gana. **Versión 0.16.1** |
+| 28/12 · 21:11 | La última tirada se ve siempre, junto a los botones, y lo que ocurre en la partida se lee en la **Crónica de la isla** |
+| 28/12 · 21:11 | La banca nunca se queda sin cartas: cada tirada paga siempre todo lo que toca. **Versión 0.16.2** |
 
 ## Qué ordenador hace falta
 
